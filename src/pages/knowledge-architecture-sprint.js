@@ -66,9 +66,9 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           knowledge graph.
         </h1>
         <p className="kas-subtitle">
-          A fixed-fee, two-week sprint to turn messy PDFs, Word documents, and
-          complex legacy taxonomies into a clean, testable version-zero data
-          model.
+          For document-heavy organisations building AI products that have to be
+          reliable. A fixed-fee, two-week sprint to find the minimum viable
+          data model for your content and expertise.
         </p>
 
         <div className="kas-pills">
