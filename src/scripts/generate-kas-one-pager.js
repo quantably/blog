@@ -105,6 +105,9 @@ async function generateKasOnePager() {
       document.querySelectorAll(".scroll-reveal").forEach((el) => {
         el.classList.add("visible")
       })
+      document.querySelectorAll("details.kas-faq-item").forEach((el) => {
+        el.open = true
+      })
     })
     await new Promise((resolve) => setTimeout(resolve, 400))
 

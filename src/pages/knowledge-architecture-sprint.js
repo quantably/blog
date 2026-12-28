@@ -309,7 +309,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           </p>
         </ScrollReveal>
 
-        <ScrollReveal className="cs-section kas-print-hide">
+        <ScrollReveal className="cs-section kas-print-page3">
           <h2>Common questions</h2>
           <div className="kas-faq">
             {COMMON_QUESTIONS.map(({ q, a }) => (
@@ -321,7 +321,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           </div>
         </ScrollReveal>
 
-        <ScrollReveal className="cs-section">
+        <ScrollReveal className="cs-section kas-print-commercials">
           <h2>Commercials</h2>
           <ul className="cs-tech-list">
             <li className="cs-tech-item">

@@ -1103,16 +1103,25 @@ p {
   }
 
   body:has(.kas-header) .kas-content {
+    display: flex;
+    flex-direction: column;
     padding: 16pt 0 0;
     max-width: none;
     border-top: 0;
   }
 
+  body:has(.kas-header) .kas-content > .cs-section:nth-child(1) { order: 1; }
+  body:has(.kas-header) .kas-content > .cs-section:nth-child(2) { order: 2; }
+  body:has(.kas-header) .kas-print-page2 { order: 3; }
+  body:has(.kas-header) .kas-print-commercials { order: 4; }
+  body:has(.kas-header) .kas-print-page3 { order: 5; }
+
   body:has(.kas-header) .cs-section {
     margin: 0 0 24pt;
   }
 
-  body:has(.kas-header) .kas-print-page2 {
+  body:has(.kas-header) .kas-print-page2,
+  body:has(.kas-header) .kas-print-page3 {
     break-before: page;
     page-break-before: always;
   }
@@ -1270,9 +1279,51 @@ p {
     margin: 0;
   }
 
+  body:has(.kas-header) .kas-faq {
+    border-top: 1px solid #e2e1dc;
+  }
+
+  body:has(.kas-header) .kas-print-page3 {
+    margin-bottom: 12pt;
+  }
+
+  body:has(.kas-header) .kas-print-page3 h2 {
+    margin-bottom: 8pt;
+    padding-top: 9pt;
+  }
+
+  body:has(.kas-header) .kas-faq-item {
+    border-bottom: 1px solid #e2e1dc;
+    padding: 3.5pt 0 4pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body:has(.kas-header) .kas-faq-item summary {
+    display: block;
+    padding: 0;
+    font-size: 10.5pt;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #1a1a1a;
+    cursor: default;
+  }
+
+  body:has(.kas-header) .kas-faq-item summary::after {
+    display: none;
+  }
+
+  body:has(.kas-header) .kas-faq-item p {
+    margin: 2pt 0 0;
+    font-size: 10.5pt;
+    font-weight: 400;
+    line-height: 1.38;
+    color: #26292e;
+  }
+
   body:has(.kas-header) .cs-cta {
-    margin: 8pt 0 0;
-    padding: 12pt 14pt 13pt;
+    margin: 10pt 0 0;
+    padding: 10pt 12pt 11pt;
     max-width: none;
     text-align: left;
     background: rgba(31, 111, 109, 0.08) !important;
