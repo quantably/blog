@@ -94,6 +94,62 @@ const KnowledgeArchitectureSprint = ({ location }) => {
 
       <div className="kas-content">
         <ScrollReveal className="cs-section">
+          <div className="kas-compare">
+            <div className="kas-compare-head">
+              <span>Approach</span>
+              <span>Outcome</span>
+            </div>
+
+            <div className="kas-compare-row">
+              <svg className="kas-compare-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M8 4.5h8.5A1.5 1.5 0 0 1 18 6v12" />
+                <rect x="5" y="6.5" width="11.5" height="13" rx="1.2" />
+                <path d="M8 10.5h5.5M8 13.5h5.5M8 16.5h3.5" />
+              </svg>
+              <div className="kas-compare-copy">
+                <div className="kas-compare-title">LLM in front of raw PDFs</div>
+                <div className="kas-compare-sub">No shared structure or definitions</div>
+              </div>
+              <div className="kas-compare-status">Unreliable</div>
+            </div>
+
+            <div className="kas-compare-row">
+              <svg className="kas-compare-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <circle cx="6" cy="7" r="1.7" />
+                <circle cx="17.5" cy="6" r="1.7" />
+                <circle cx="12" cy="12" r="1.7" />
+                <circle cx="7" cy="17.5" r="1.7" />
+                <circle cx="18" cy="16.5" r="1.7" />
+                <path d="M7.4 8.3 10.7 11M16.2 7.3 13.3 10.8M10.8 13.2 8.2 16.2M13.4 13.1 16.6 15.4M6.6 8.6 16.8 15.6M17.6 7.4 8.2 16.4" />
+              </svg>
+              <div className="kas-compare-copy">
+                <div className="kas-compare-title">Full ontology or knowledge graph upfront</div>
+                <div className="kas-compare-sub">Months modelling before shipping</div>
+              </div>
+              <div className="kas-compare-status">Stalls out</div>
+            </div>
+
+            <div className="kas-compare-rule" />
+
+            <div className="kas-compare-row kas-compare-row-spot">
+              <svg className="kas-compare-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <circle cx="6" cy="12" r="2.1" />
+                <circle cx="18" cy="7" r="2.1" />
+                <circle cx="18" cy="17" r="2.1" />
+                <path d="M8 11.2 16 8.1M8 12.8 16 15.9" />
+              </svg>
+              <div className="kas-compare-copy">
+                <div className="kas-compare-title">Minimum viable model</div>
+                <div className="kas-compare-sub">Map core concepts, discover the rest through real use&nbsp;cases</div>
+              </div>
+              <div className="kas-compare-pill">Sweet spot</div>
+            </div>
+
+            <p className="kas-compare-takeaway">Start small. Ship early. Let real use cases grow the model.</p>
+          </div>
+        </ScrollReveal>
+
+        <ScrollReveal className="cs-section">
           <h2>Outcomes</h2>
           <ul className="kas-deliverables">
             <li>
