@@ -61,6 +61,10 @@ const KnowledgeArchitectureSprint = ({ location }) => {
         </Link>
 
         <div className="kas-print-brand">Quantably</div>
+        <div className="kas-print-kicker">
+          <span className="kas-print-kicker-bar" aria-hidden="true" />
+          QUANTABLY&nbsp;&nbsp;|&nbsp;&nbsp;KNOWLEDGE ARCHITECTURE SPRINT
+        </div>
         <div className="hero-above">Knowledge Architecture Sprint</div>
         <h1 className="kas-title">
           Trustworthy AI starts with the right data model, not a massive
@@ -252,7 +256,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           </ol>
         </ScrollReveal>
 
-        <ScrollReveal className="cs-section">
+        <ScrollReveal className="cs-section kas-print-page2">
           <h2>What you walk away with</h2>
           <ul className="kas-outcomes">
             <li>
@@ -379,6 +383,13 @@ const KnowledgeArchitectureSprint = ({ location }) => {
         <p className="kas-cta-note">
           Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> or book a quick
           15-minute chat.
+        </p>
+        <p className="kas-print-next">
+          Book a 15-minute intro call at{" "}
+          <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+            cal.com/quantably/30min
+          </a>
+          , or email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
         </p>
         <div className="cs-cta-links">
           <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
