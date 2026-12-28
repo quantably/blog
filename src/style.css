@@ -765,6 +765,26 @@ p {
   color: var(--text);
   text-align: center;
 }
+.kas-outcomes {
+  margin: 0 0 2rem;
+  padding-left: 1.25em;
+  list-style: disc;
+}
+.kas-outcomes li {
+  font-size: 1.05rem;
+  font-weight: 300;
+  color: var(--text-dim);
+  line-height: 1.85;
+  margin-bottom: 0.75rem;
+  padding-left: 0.2rem;
+}
+.kas-outcomes li::marker {
+  color: var(--accent);
+}
+.kas-outcomes strong {
+  font-weight: 500;
+  color: var(--text);
+}
 .kas-fork,
 .kas-deliverables {
   list-style: none;

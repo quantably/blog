@@ -151,7 +151,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
 
         <ScrollReveal className="cs-section">
           <h2>Outcomes</h2>
-          <ul className="kas-deliverables">
+          <ul className="kas-outcomes">
             <li>
               <strong>Clear architecture choices:</strong> know which data store
               your AI products actually need, and what a taxonomy, ontology, or
