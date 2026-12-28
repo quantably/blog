@@ -750,16 +750,6 @@ p {
   color: var(--text-faint);
   line-height: 1.6;
 }
-.kas-quote {
-  margin-top: 2rem;
-  padding: 1.75rem 0 0;
-  border-top: 1px solid var(--edge);
-  border-left: 2px solid var(--accent);
-  padding-left: 1.5rem;
-}
-.kas-quote .t-quote {
-  margin-bottom: 1.25rem;
-}
 .kas-cta-note {
   font-size: 1.05rem;
   font-weight: 300;

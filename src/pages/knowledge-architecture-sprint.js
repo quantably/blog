@@ -168,15 +168,6 @@ const KnowledgeArchitectureSprint = ({ location }) => {
             user trust, rather than over-engineering a model you will struggle
             to maintain.
           </p>
-          <div className="kas-quote">
-            <div className="t-quote">
-              "A terrific collaborator who helped us quickly bring our genAI
-              ideas to life. Patient, pragmatic and adaptable, he effectively
-              communicates choices and challenges."
-            </div>
-            <div className="t-name">Matt Walton</div>
-            <div className="t-role">Fractional Product Leader</div>
-          </div>
         </ScrollReveal>
 
         <ScrollReveal className="cs-section">
