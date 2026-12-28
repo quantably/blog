@@ -242,7 +242,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
 
         <ScrollReveal className="cs-section">
           <h2>What you walk away with</h2>
-          <ul className="kas-deliverables">
+          <ul className="kas-outcomes">
             <li>
               <strong>Minimum viable version-zero data model:</strong> Core
               objects, attributes, and relationships, separating what genuinely

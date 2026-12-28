@@ -785,14 +785,12 @@ p {
   font-weight: 500;
   color: var(--text);
 }
-.kas-fork,
-.kas-deliverables {
+.kas-fork {
   list-style: none;
   padding: 0;
   margin: 0 0 2rem;
 }
-.kas-fork li,
-.kas-deliverables li {
+.kas-fork li {
   font-size: 1.05rem;
   font-weight: 300;
   color: var(--text-dim);
@@ -801,8 +799,7 @@ p {
   border-left: 2px solid var(--edge);
   margin-bottom: 0.75rem;
 }
-.kas-fork strong,
-.kas-deliverables strong {
+.kas-fork strong {
   font-weight: 500;
   color: var(--text);
 }
