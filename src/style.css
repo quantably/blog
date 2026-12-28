@@ -588,6 +588,10 @@ p {
   flex-shrink: 0;
   margin-top: 0.55rem;
 }
+.mode-card strong {
+  font-weight: 500;
+  color: var(--text);
+}
 @media (max-width: 768px) {
   .services { padding-left: 1.5rem; padding-right: 1.5rem; }
   .modes-grid { grid-template-columns: 1fr; }

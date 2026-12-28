@@ -63,9 +63,10 @@ const HomePage = ({ data, location }) => {
             <h3>Knowledge Architecture Sprint</h3>
             <p className="mode-desc">For document-heavy organisations building AI products that have to be reliable. A fixed-fee, two-week sprint to find the minimum viable data model for your content and expertise.</p>
             <ul>
-              <li>Prune complex PDFs and legacy taxonomies down to a clean v0 model</li>
-              <li>Agree a starter vocabulary and test queries before building</li>
-              <li>Avoid both untrustworthy raw-doc AI and over-engineered knowledge graphs</li>
+              <li><span><strong>Clear architecture choices:</strong> know which data store your AI products actually need, and what a taxonomy, ontology, or knowledge graph each unlocks</span></li>
+              <li><span><strong>A foundational data model:</strong> a clean v0 model you can build and iterate new AI products on</span></li>
+              <li><span><strong>A systematic way to evaluate:</strong> concrete test queries to check whether new AI products built on the model are reliable</span></li>
+              <li><span><strong>A repeatable method:</strong> a bottom-up framework for discovering and evolving your data model as new content and use cases arrive</span></li>
             </ul>
             <Link to="/knowledge-architecture-sprint" className="mode-cta">Learn more &#8594;</Link>
           </div>
