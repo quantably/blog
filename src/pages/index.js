@@ -13,9 +13,9 @@ const HomePage = ({ data, location }) => {
     <Layout location={location} title={siteTitle}>
       {/* Hero */}
       <section className="hero">
-        <div className="hero-above">AI Consulting</div>
-        <h1>AI lets you build <em>anything.</em> I help you ship the <em>right</em> AI products.</h1>
-        <p className="hero-body">The barrier to building has never been lower. The barrier to choosing has never been higher. I bring the focus.</p>
+        <div className="hero-above">AI &amp; Data Consulting</div>
+        <h1>Ship AI products people can actually trust.</h1>
+        <p className="hero-body">Anyone can build an AI demo now. I help organisations turn messy documents, data, and expertise into reliable AI products and team workflows.</p>
         <a href="https://cal.com/quantably/30min" target="_blank" rel="noopener noreferrer" className="hero-cta">Schedule a conversation &#8594;</a>
         <div className="hero-bullets">
           <span>No long-term commitment</span>
