@@ -60,6 +60,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           &#8592; Back
         </Link>
 
+        <div className="kas-print-brand">Quantably</div>
         <div className="hero-above">Knowledge Architecture Sprint</div>
         <h1 className="kas-title">
           Trustworthy AI starts with the right data model, not a massive
@@ -89,11 +90,22 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           <a href={`mailto:${EMAIL}`} className="kas-email">
             or email {EMAIL}
           </a>
+          <a
+            href="/knowledge-architecture-sprint/one-pager.pdf"
+            className="kas-pdf-download"
+          >
+            Download PDF
+          </a>
         </div>
       </div>
 
       <div className="kas-content">
         <ScrollReveal className="cs-section">
+          <p className="kas-compare-lead">
+            Better models won't fix this on their own. No matter how intelligent
+            the model gets, it cannot guess organisational decisions and rules
+            that are missing or contradictory across your documents.
+          </p>
           <div className="kas-compare">
             <div className="kas-compare-head">
               <span>Approach</span>
@@ -174,7 +186,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           </ul>
         </ScrollReveal>
 
-        <ScrollReveal className="cs-section">
+        <ScrollReveal className="cs-section kas-print-hide">
           <h2>The problem</h2>
           <p>
             Most organisations trying to build AI over their own expertise hit
@@ -199,7 +211,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           </p>
         </ScrollReveal>
 
-        <ScrollReveal className="cs-section">
+        <ScrollReveal className="cs-section kas-print-hide">
           <h2>How it works</h2>
           <ol className="kas-steps">
             <li>
@@ -267,7 +279,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
             </li>
           </ul>
 
-          <figure className="kas-figure">
+          <figure className="kas-figure kas-print-hide">
             <img
               src="/knowledge-architecture-sprint-model.jpg"
               alt="Whiteboard sketch showing scattered content silos (reports and PDFs, spreadsheets, and team notes) becoming a version-zero data model of Topic, Document, and Evidence, with a shared vocabulary and test queries."
@@ -282,7 +294,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           </figure>
         </ScrollReveal>
 
-        <ScrollReveal className="cs-section">
+        <ScrollReveal className="cs-section kas-print-hide">
           <h2>Why Quantably</h2>
           <p>
             I have spent 15 years working on applied AI and data systems across
@@ -293,7 +305,7 @@ const KnowledgeArchitectureSprint = ({ location }) => {
           </p>
         </ScrollReveal>
 
-        <ScrollReveal className="cs-section">
+        <ScrollReveal className="cs-section kas-print-hide">
           <h2>Common questions</h2>
           <div className="kas-faq">
             {COMMON_QUESTIONS.map(({ q, a }) => (

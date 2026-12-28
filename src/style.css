@@ -670,6 +670,29 @@ p {
   transition: color 0.3s;
 }
 .kas-email:hover { color: var(--accent); }
+.kas-pdf-download {
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--text-dim);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+.kas-pdf-download:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.kas-compare-lead {
+  font-size: 1.05rem;
+  font-weight: 300;
+  color: var(--text-dim);
+  line-height: 1.75;
+  margin: 0 0 1.35rem;
+}
+.kas-print-brand {
+  display: none;
+}
 .kas-content {
   padding: 3rem 3rem 6rem;
   max-width: 800px;
@@ -949,6 +972,224 @@ p {
     padding: 0.9rem 0.55rem;
   }
   .kas-compare-takeaway { font-size: 1rem; }
+}
+
+/* ================================
+   KAS PRINT / A4 ONE-PAGER
+   ================================ */
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: #faf7f2 !important;
+    color: #1a1612 !important;
+    font-size: 10.5pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body:has(.kas-header) {
+    padding: 12mm 14mm 13mm;
+  }
+
+  body:has(.kas-header) .site-nav,
+  body:has(.kas-header) .site-footer,
+  body:has(.kas-header) .cs-back,
+  body:has(.kas-header) .kas-pdf-download,
+  body:has(.kas-header) .kas-print-hide,
+  body:has(.kas-header) .kas-figure {
+    display: none !important;
+  }
+
+  body:has(.kas-header) .scroll-reveal,
+  body:has(.kas-header) .scroll-reveal.stagger-children > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  body:has(.kas-header) .kas-print-brand {
+    display: block;
+    font-size: 8pt;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #4a4339;
+    margin: 0 0 8pt;
+  }
+
+  body:has(.kas-header) .kas-header {
+    padding: 0 0 8pt;
+    max-width: none;
+  }
+
+  body:has(.kas-header) .kas-header .hero-above {
+    margin: 0 0 8pt;
+    font-size: 8pt;
+  }
+
+  body:has(.kas-header) .kas-title {
+    font-size: 20pt;
+    line-height: 1.15;
+    margin: 0 0 7pt;
+  }
+
+  body:has(.kas-header) .kas-subtitle {
+    font-size: 10.5pt;
+    line-height: 1.45;
+    max-width: none;
+    margin: 0 0 8pt;
+  }
+
+  body:has(.kas-header) .kas-pills {
+    gap: 5pt;
+    margin: 0 0 8pt;
+  }
+
+  body:has(.kas-header) .kas-pills span {
+    font-size: 8pt;
+    padding: 2.5pt 7pt;
+    background: #f2ede6 !important;
+    border-color: #ddd6cb !important;
+  }
+
+  body:has(.kas-header) .kas-cta-row {
+    gap: 8pt 14pt;
+  }
+
+  body:has(.kas-header) .hero-cta,
+  body:has(.kas-header) .kas-email {
+    font-size: 9pt;
+  }
+
+  body:has(.kas-header) .kas-content {
+    padding: 8pt 0 0;
+    max-width: none;
+    border-top: 1px solid #ddd6cb;
+  }
+
+  body:has(.kas-header) .cs-section {
+    margin-bottom: 11pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body:has(.kas-header) .cs-section h2 {
+    font-size: 13.5pt;
+    margin: 0 0 6pt;
+  }
+
+  body:has(.kas-header) .kas-compare-lead {
+    font-size: 10.5pt;
+    line-height: 1.45;
+    margin: 0 0 8pt;
+  }
+
+  body:has(.kas-header) .kas-compare {
+    padding: 8pt 10pt 8pt;
+    background: #fffdf9 !important;
+    border-color: #ddd6cb !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body:has(.kas-header) .kas-compare-head {
+    font-size: 7.5pt;
+    padding: 0 0 5pt;
+  }
+
+  body:has(.kas-header) .kas-compare-row {
+    padding: 6pt 0;
+    gap: 6pt 8pt;
+  }
+
+  body:has(.kas-header) .kas-compare-icon {
+    width: 15pt;
+    height: 15pt;
+  }
+
+  body:has(.kas-header) .kas-compare-title {
+    font-size: 10pt;
+  }
+
+  body:has(.kas-header) .kas-compare-sub {
+    font-size: 8.5pt;
+  }
+
+  body:has(.kas-header) .kas-compare-status,
+  body:has(.kas-header) .kas-compare-pill {
+    font-size: 7.5pt;
+  }
+
+  body:has(.kas-header) .kas-compare-row-spot {
+    margin: 3pt 0 1pt;
+    padding: 6pt 7pt;
+    background: rgba(42, 122, 110, 0.08) !important;
+  }
+
+  body:has(.kas-header) .kas-compare-takeaway {
+    font-size: 10.5pt;
+    margin: 5pt 0 0;
+    padding-top: 6pt;
+  }
+
+  body:has(.kas-header) .kas-outcomes {
+    margin: 0;
+  }
+
+  body:has(.kas-header) .kas-outcomes li {
+    font-size: 10pt;
+    line-height: 1.4;
+    margin-bottom: 4pt;
+  }
+
+  body:has(.kas-header) .cs-tech-item {
+    padding: 5pt 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body:has(.kas-header) .cs-tech-name {
+    font-size: 10pt;
+    margin-bottom: 1pt;
+  }
+
+  body:has(.kas-header) .cs-tech-reason {
+    font-size: 9.5pt;
+    line-height: 1.4;
+  }
+
+  body:has(.kas-header) .cs-cta {
+    padding: 10pt 0 0;
+    max-width: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body:has(.kas-header) .cs-cta h2 {
+    font-size: 13pt;
+    margin: 0 0 4pt;
+  }
+
+  body:has(.kas-header) .kas-cta-note {
+    font-size: 10pt;
+    margin: 4pt auto 0;
+  }
+
+  body:has(.kas-header) .cs-cta-links {
+    margin-top: 8pt;
+    gap: 16pt;
+  }
+
+  body:has(.kas-header) a {
+    color: #2a7a6e !important;
+    text-decoration: none;
+  }
 }
 
 /* ================================
