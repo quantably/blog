@@ -982,7 +982,7 @@ p {
 @media print {
   @page {
     size: A4;
-    margin: 22mm 22mm 20mm 22mm;
+    margin: 22mm 20mm 20mm 20mm;
     @top-center {
       content: "Knowledge Architecture Sprint | Quantably";
       font-family: "DM Sans", sans-serif;
@@ -1017,6 +1017,8 @@ p {
     font-family: "DM Sans", sans-serif;
     font-size: 10.5pt;
     line-height: 1.5;
+    max-width: 100%;
+    overflow-wrap: break-word;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
