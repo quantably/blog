@@ -7,6 +7,41 @@ import Seo from "../components/seo"
 const BOOKING_URL = "https://cal.com/quantably/30min"
 const EMAIL = "peter@quantably.co"
 
+const COMMON_QUESTIONS = [
+  {
+    q: "What is the difference between a taxonomy, an ontology, and a knowledge graph?",
+    a: "In plain English, they are three levels of structure. A taxonomy is a list of categories or tags (like topics, subjects, or care themes). An ontology is a set of rules describing the types of things in your world and how they connect (for example, a Guidance Report contains Recommendations, applies to an Age Group, and supersedes an earlier Edition). A knowledge graph is the live database populated with your actual content following those rules.",
+  },
+  {
+    q: "Do we actually need an ontology or a knowledge graph?",
+    a: "Often, no. Many organisations do not need a full knowledge graph to get trustworthy AI. A small, clean version-zero data model (just the handful of objects, labels, and relationships that matter for real user questions) usually gets you most of the benefit at a fraction of the cost and maintenance.",
+  },
+  {
+    q: "How do we know which level of structure we need?",
+    a: "That is exactly what this two-week sprint is designed to answer. Instead of guessing or starting a six-month modelling project, we test what a modern LLM can already handle on your real content, see where it fails, and define only the minimum structure needed to fix those failures.",
+  },
+  {
+    q: "We already switched on AI search (or a Copilot/Gemini pilot) over our site. Is this still relevant?",
+    a: "Yes. Turning on AI search over existing web pages and PDFs is quick, but teams often find the answers are patchy, miss connections between documents, or cite outdated material. The sprint gives you an honest evaluation against real practitioner questions and shows the smallest data-model changes needed to make it trustworthy.",
+  },
+  {
+    q: "Our content is mostly messy PDFs, Word documents, and web pages. Are we too early?",
+    a: "No, that is the normal starting point. You do not need to clean up or migrate your whole library before we start. Sharing a representative sample of documents and any existing tags or prototypes is enough for the sprint.",
+  },
+  {
+    q: "We already have a large legacy taxonomy. Do we have to throw it away?",
+    a: "No. Legacy taxonomies usually grow over years to serve different teams and websites. In the sprint we prune what you already have down to a clean starter vocabulary for v0, keeping the distinctions that actually improve retrieval and dropping the bloat.",
+  },
+  {
+    q: "How does this stop AI mixing up old guidance with current guidance, or the wrong audience?",
+    a: "Raw document search treats every chunk of text roughly the same, which is why it struggles with superseded guidance, version dates, jurisdictions, or target groups. Capturing those boundaries explicitly in a lightweight v0 data model is usually the quickest way to make answers reliable.",
+  },
+  {
+    q: "Do we need an internal engineering team to use the output?",
+    a: "No. The model pack is written in plain English so subject experts, policy leads, and product owners can sign off on it, while still being concrete enough to hand straight to an internal engineer, an external agency, or a small follow-on prototype.",
+  },
+]
+
 const KnowledgeArchitectureSprint = ({ location }) => {
   React.useEffect(() => {
     if (!window.location.hash) {
@@ -103,6 +138,13 @@ const KnowledgeArchitectureSprint = ({ location }) => {
                 journeys, prune away legacy taxonomy complexity, and agree the
                 minimum viable objects and relationships worth modelling first.
               </p>
+              <p>
+                For teams who want the grounding first, the session can start
+                with an optional plain-English opening module covering
+                taxonomies, ontologies, knowledge graphs, and how they work
+                with LLMs, so domain and technical stakeholders share the same
+                language before modelling begins.
+              </p>
             </li>
             <li>
               <div className="kas-step-title">
@@ -168,6 +210,18 @@ const KnowledgeArchitectureSprint = ({ location }) => {
             user trust, rather than over-engineering a model you will struggle
             to maintain.
           </p>
+        </ScrollReveal>
+
+        <ScrollReveal className="cs-section">
+          <h2>Common questions</h2>
+          <div className="kas-faq">
+            {COMMON_QUESTIONS.map(({ q, a }) => (
+              <details key={q} className="kas-faq-item">
+                <summary>{q}</summary>
+                <p>{a}</p>
+              </details>
+            ))}
+          </div>
         </ScrollReveal>
 
         <ScrollReveal className="cs-section">
