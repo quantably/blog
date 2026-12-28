@@ -63,9 +63,9 @@ const HomePage = ({ data, location }) => {
             <h3>Knowledge Architecture Sprint</h3>
             <p className="mode-desc">A two-week sprint to model your documents and expertise for reliable AI.</p>
             <ul>
-              <li>Clarity on the data store and structure your AI needs</li>
-              <li>A foundational v0 data model to build and iterate on</li>
-              <li>Test queries and a bottom-up framework to keep it reliable</li>
+              <li>Know how to structure your content so AI gives accurate answers</li>
+              <li>Avoid wasting months over-engineering a knowledge graph</li>
+              <li>A practical starting model your team can build on straight away</li>
             </ul>
             <Link to="/knowledge-architecture-sprint" className="mode-cta">Learn more &#8594;</Link>
           </div>
