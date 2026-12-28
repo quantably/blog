@@ -94,6 +94,31 @@ const KnowledgeArchitectureSprint = ({ location }) => {
 
       <div className="kas-content">
         <ScrollReveal className="cs-section">
+          <h2>Outcomes</h2>
+          <ul className="kas-deliverables">
+            <li>
+              <strong>Clear architecture choices:</strong> know which data store
+              your AI products actually need, and what a taxonomy, ontology, or
+              knowledge graph each unlocks
+            </li>
+            <li>
+              <strong>A foundational data model:</strong> a clean v0 model you
+              can build and iterate new AI products on
+            </li>
+            <li>
+              <strong>A systematic way to evaluate:</strong> concrete test
+              queries to check whether new AI products built on the model are
+              reliable
+            </li>
+            <li>
+              <strong>A repeatable method:</strong> a bottom-up framework for
+              discovering and evolving your data model as new content and use
+              cases arrive
+            </li>
+          </ul>
+        </ScrollReveal>
+
+        <ScrollReveal className="cs-section">
           <h2>The problem</h2>
           <p>
             Most organisations trying to build AI over their own expertise hit

@@ -61,12 +61,11 @@ const HomePage = ({ data, location }) => {
         <ScrollReveal className="modes-grid" staggerChildren>
           <div className="mode-card">
             <h3>Knowledge Architecture Sprint</h3>
-            <p className="mode-desc">For document-heavy organisations building AI products that have to be reliable. A fixed-fee, two-week sprint to find the minimum viable data model for your content and expertise.</p>
+            <p className="mode-desc">A two-week sprint to model your documents and expertise for reliable AI.</p>
             <ul>
-              <li><span><strong>Clear architecture choices:</strong> know which data store your AI products actually need, and what a taxonomy, ontology, or knowledge graph each unlocks</span></li>
-              <li><span><strong>A foundational data model:</strong> a clean v0 model you can build and iterate new AI products on</span></li>
-              <li><span><strong>A systematic way to evaluate:</strong> concrete test queries to check whether new AI products built on the model are reliable</span></li>
-              <li><span><strong>A repeatable method:</strong> a bottom-up framework for discovering and evolving your data model as new content and use cases arrive</span></li>
+              <li>Clarity on the data store and structure your AI needs</li>
+              <li>A foundational v0 data model to build and iterate on</li>
+              <li>Test queries and a bottom-up framework to keep it reliable</li>
             </ul>
             <Link to="/knowledge-architecture-sprint" className="mode-cta">Learn more &#8594;</Link>
           </div>
