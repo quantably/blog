@@ -60,14 +60,14 @@ const HomePage = ({ data, location }) => {
 
         <ScrollReveal className="modes-grid" staggerChildren>
           <div className="mode-card">
-            <h3>Strategy Workshop</h3>
-            <p className="mode-desc">A half-day workshop plus write-up to help you:</p>
+            <h3>Knowledge Architecture Sprint</h3>
+            <p className="mode-desc">A fixed-fee, two-week sprint to find the minimum viable data model for your documents and expertise.</p>
             <ul>
-              <li>Clear picture of where AI fits in your business</li>
-              <li>A prioritised roadmap, not a hundred ideas</li>
-              <li>Aligned to your goals, not the hype cycle</li>
+              <li>Prune complex PDFs and legacy taxonomies down to a clean v0 model</li>
+              <li>Agree a starter vocabulary and test queries before building</li>
+              <li>Avoid both untrustworthy raw-doc AI and over-engineered knowledge graphs</li>
             </ul>
-            <a href="https://cal.com/quantably/30min" target="_blank" rel="noopener noreferrer" className="mode-cta">Learn more &#8594;</a>
+            <Link to="/knowledge-architecture-sprint" className="mode-cta">Learn more &#8594;</Link>
           </div>
           <div className="mode-card">
             <h3>Advisory</h3>
