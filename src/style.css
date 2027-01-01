@@ -2228,3 +2228,161 @@ p {
     list-style-position: inside;
   }
 }
+
+/* ================================
+   SOFT GRADIENT HEROES (Sky Silk)
+   Palette: #DDE4EF, #C4D4EF, #ADC5ED, #99B6EC, #85A8E9.
+   Screen only; print and the Sprint PDF keep their original styles.
+   ================================ */
+@media screen {
+  html:has(section.hero),
+  html:has(.kas-header) {
+    overflow-x: clip;
+  }
+
+  section.hero,
+  .kas-header {
+    position: relative;
+    isolation: isolate;
+  }
+
+  section.hero::before,
+  .kas-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    z-index: -1;
+    pointer-events: none;
+    background-color: rgba(221, 228, 239, 0.95);
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'180' height%3D'180'%3E%3Cfilter id%3D'n'%3E%3CfeTurbulence type%3D'fractalNoise' baseFrequency%3D'.8' numOctaves%3D'3' stitchTiles%3D'stitch'%2F%3E%3CfeColorMatrix values%3D'0 0 0 0 .32  0 0 0 0 .28  0 0 0 0 .22  0 0 0 .16 -.03'%2F%3E%3C%2Ffilter%3E%3Crect width%3D'100%25' height%3D'100%25' filter%3D'url(%23n)'%2F%3E%3C%2Fsvg%3E"),
+      radial-gradient(ellipse 12% 120% at -3% 35%,
+        rgba(250, 247, 242, 0.38) 0%, rgba(250, 247, 242, 0.357) 15%, rgba(250, 247, 242, 0.293) 30%, rgba(250, 247, 242, 0.201) 45%, rgba(250, 247, 242, 0.114) 60%, rgba(250, 247, 242, 0.046) 75%, rgba(250, 247, 242, 0.011) 88%, rgba(250, 247, 242, 0) 100%),
+      radial-gradient(ellipse 12% 120% at 103% 35%,
+        rgba(250, 247, 242, 0.38) 0%, rgba(250, 247, 242, 0.357) 15%, rgba(250, 247, 242, 0.293) 30%, rgba(250, 247, 242, 0.201) 45%, rgba(250, 247, 242, 0.114) 60%, rgba(250, 247, 242, 0.046) 75%, rgba(250, 247, 242, 0.011) 88%, rgba(250, 247, 242, 0) 100%),
+      radial-gradient(ellipse 48% 65% at 79% 24%,
+        rgba(133, 168, 233, 0.38) 0%, rgba(133, 168, 233, 0.357) 15%, rgba(133, 168, 233, 0.293) 30%, rgba(133, 168, 233, 0.201) 45%, rgba(133, 168, 233, 0.114) 60%, rgba(133, 168, 233, 0.046) 75%, rgba(133, 168, 233, 0.011) 88%, rgba(133, 168, 233, 0) 100%),
+      radial-gradient(ellipse 65% 80% at 88% 30%,
+        rgba(153, 182, 236, 0.7) 0%, rgba(153, 182, 236, 0.658) 15%, rgba(153, 182, 236, 0.539) 30%, rgba(153, 182, 236, 0.371) 45%, rgba(153, 182, 236, 0.21) 60%, rgba(153, 182, 236, 0.084) 75%, rgba(153, 182, 236, 0.021) 88%, rgba(153, 182, 236, 0) 100%),
+      radial-gradient(ellipse 38% 65% at 40% 4%,
+        rgba(221, 228, 239, 0.95) 0%, rgba(221, 228, 239, 0.893) 15%, rgba(221, 228, 239, 0.731) 30%, rgba(221, 228, 239, 0.503) 45%, rgba(221, 228, 239, 0.285) 60%, rgba(221, 228, 239, 0.114) 75%, rgba(221, 228, 239, 0.028) 88%, rgba(221, 228, 239, 0) 100%),
+      radial-gradient(ellipse 52% 62% at 8% 12%,
+        rgba(173, 197, 237, 0.55) 0%, rgba(173, 197, 237, 0.517) 15%, rgba(173, 197, 237, 0.424) 30%, rgba(173, 197, 237, 0.292) 45%, rgba(173, 197, 237, 0.165) 60%, rgba(173, 197, 237, 0.066) 75%, rgba(173, 197, 237, 0.017) 88%, rgba(173, 197, 237, 0) 100%),
+      radial-gradient(ellipse 90% 90% at 30% 35%,
+        rgba(196, 212, 239, 0.8) 0%, rgba(196, 212, 239, 0.752) 15%, rgba(196, 212, 239, 0.616) 30%, rgba(196, 212, 239, 0.424) 45%, rgba(196, 212, 239, 0.24) 60%, rgba(196, 212, 239, 0.096) 75%, rgba(196, 212, 239, 0.024) 88%, rgba(196, 212, 239, 0) 100%);
+    -webkit-mask-image: linear-gradient(to bottom,
+      #000 0%, #000 48%, rgba(0, 0, 0, 0.94) 57%,
+        rgba(0, 0, 0, 0.78) 66%, rgba(0, 0, 0, 0.55) 75%,
+        rgba(0, 0, 0, 0.31) 84%, rgba(0, 0, 0, 0.12) 92%,
+        rgba(0, 0, 0, 0.03) 97%, transparent 100%);
+    mask-image: linear-gradient(to bottom,
+      #000 0%, #000 48%, rgba(0, 0, 0, 0.94) 57%,
+        rgba(0, 0, 0, 0.78) 66%, rgba(0, 0, 0, 0.55) 75%,
+        rgba(0, 0, 0, 0.31) 84%, rgba(0, 0, 0, 0.12) 92%,
+        rgba(0, 0, 0, 0.03) 97%, transparent 100%);
+  }
+
+  section.hero::after {
+    content: none;
+  }
+
+  section.hero .hero-above,
+  .kas-header .hero-above,
+  section.hero .hero-body,
+  section.hero .hero-bullets span,
+  section.hero .hero-scroll,
+  .kas-header .kas-subtitle,
+  .kas-header .cs-back,
+  .kas-header .kas-email,
+  .kas-header .kas-pdf-download {
+    color: #29394C;
+  }
+
+  section.hero .hero-bullets span::before,
+  section.hero h1 em,
+  .kas-header .cs-back:hover,
+  .kas-header .kas-email:hover,
+  .kas-header .kas-pdf-download:hover {
+    color: #1D5E54;
+  }
+
+  section.hero .hero-cta:hover,
+  .kas-header .hero-cta:hover {
+    color: #12463E;
+  }
+
+  section.hero .hero-cta,
+  .kas-header .hero-cta {
+    color: #1D5E54;
+  }
+
+  .kas-header .kas-pills span {
+    background: rgba(250, 247, 242, 0.72);
+  }
+
+  @media (max-width: 768px) {
+    section.hero::before,
+    .kas-header::before {
+      background-color: rgba(221, 228, 239, 0.95);
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'180' height%3D'180'%3E%3Cfilter id%3D'n'%3E%3CfeTurbulence type%3D'fractalNoise' baseFrequency%3D'.8' numOctaves%3D'3' stitchTiles%3D'stitch'%2F%3E%3CfeColorMatrix values%3D'0 0 0 0 .32  0 0 0 0 .28  0 0 0 0 .22  0 0 0 .16 -.03'%2F%3E%3C%2Ffilter%3E%3Crect width%3D'100%25' height%3D'100%25' filter%3D'url(%23n)'%2F%3E%3C%2Fsvg%3E"),
+        radial-gradient(ellipse 100% 48% at 90% 16%,
+          rgba(133, 168, 233, 0.3) 0%, rgba(133, 168, 233, 0.282) 15%, rgba(133, 168, 233, 0.231) 30%, rgba(133, 168, 233, 0.159) 45%, rgba(133, 168, 233, 0.09) 60%, rgba(133, 168, 233, 0.036) 75%, rgba(133, 168, 233, 0.009) 88%, rgba(133, 168, 233, 0) 100%),
+        radial-gradient(ellipse 110% 60% at 88% 22%,
+          rgba(153, 182, 236, 0.6) 0%, rgba(153, 182, 236, 0.564) 15%, rgba(153, 182, 236, 0.462) 30%, rgba(153, 182, 236, 0.318) 45%, rgba(153, 182, 236, 0.18) 60%, rgba(153, 182, 236, 0.072) 75%, rgba(153, 182, 236, 0.018) 88%, rgba(153, 182, 236, 0) 100%),
+        radial-gradient(ellipse 75% 38% at 15% 3%,
+          rgba(221, 228, 239, 0.9) 0%, rgba(221, 228, 239, 0.846) 15%, rgba(221, 228, 239, 0.693) 30%, rgba(221, 228, 239, 0.477) 45%, rgba(221, 228, 239, 0.27) 60%, rgba(221, 228, 239, 0.108) 75%, rgba(221, 228, 239, 0.027) 88%, rgba(221, 228, 239, 0) 100%),
+        radial-gradient(ellipse 110% 50% at 0% 43%,
+          rgba(173, 197, 237, 0.55) 0%, rgba(173, 197, 237, 0.517) 15%, rgba(173, 197, 237, 0.424) 30%, rgba(173, 197, 237, 0.292) 45%, rgba(173, 197, 237, 0.165) 60%, rgba(173, 197, 237, 0.066) 75%, rgba(173, 197, 237, 0.017) 88%, rgba(173, 197, 237, 0) 100%),
+        radial-gradient(ellipse 120% 55% at 50% 25%,
+          rgba(196, 212, 239, 0.75) 0%, rgba(196, 212, 239, 0.705) 15%, rgba(196, 212, 239, 0.578) 30%, rgba(196, 212, 239, 0.398) 45%, rgba(196, 212, 239, 0.225) 60%, rgba(196, 212, 239, 0.09) 75%, rgba(196, 212, 239, 0.022) 88%, rgba(196, 212, 239, 0) 100%);
+    }
+  }
+
+  /* Blend the fixed navigation into the hero until the page is scrolled.
+     Browsers without scroll-driven animations keep the original navigation. */
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      body:has(section.hero) .site-nav,
+      body:has(.kas-header) .site-nav {
+        animation-name: gradient-hero-nav;
+        animation-timing-function: linear;
+        animation-fill-mode: both;
+        animation-timeline: scroll(root block);
+        animation-range: 0 80px;
+      }
+
+      body:has(section.hero) .nav-right a,
+      body:has(.kas-header) .nav-right a {
+        color: var(--text-mid);
+      }
+      body:has(section.hero) .nav-right a.nav-cta,
+      body:has(.kas-header) .nav-right a.nav-cta {
+        color: #12463E !important;
+      }
+      body:has(section.hero) .nav-right a:hover,
+      body:has(.kas-header) .nav-right a:hover {
+        color: var(--text) !important;
+      }
+    }
+  }
+
+  @keyframes gradient-hero-nav {
+    from {
+      background-color: rgba(250, 247, 242, 0);
+      border-bottom-color: rgba(221, 214, 203, 0);
+      -webkit-backdrop-filter: blur(0);
+      backdrop-filter: blur(0);
+    }
+    to {
+      background-color: rgba(250, 247, 242, 0.9);
+      border-bottom-color: rgba(221, 214, 203, 0.5);
+      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px);
+    }
+  }
+}
