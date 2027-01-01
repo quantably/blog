@@ -50,10 +50,10 @@
     "url": "git+https://github.com/gatsbyjs/gatsby-starter-blog.git"
   },
   "scripts": {
-    "build": "gatsby build",
+    "build": "gatsby build && node src/scripts/generate-kas-one-pager.js",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
-    "deploy": "gatsby clean && NODE_ENV=production gatsby build && gh-pages -d public -b gh-pages",
+    "deploy": "gatsby clean && NODE_ENV=production gatsby build && node src/scripts/generate-kas-one-pager.js && gh-pages -d public -b gh-pages",
     "start": "gatsby develop",
     "serve": "gatsby serve",
     "clean": "gatsby clean",
