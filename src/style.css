@@ -2240,10 +2240,16 @@ p {
     overflow-x: clip;
   }
 
+  main:has(section.hero),
+  main:has(.kas-header) {
+    position: relative;
+    isolation: isolate;
+  }
+
   section.hero,
   .kas-header {
     position: relative;
-    isolation: isolate;
+    isolation: auto;
   }
 
   section.hero::before,
@@ -2251,7 +2257,8 @@ p {
     content: '';
     position: absolute;
     top: 0;
-    bottom: 0;
+    bottom: auto;
+    height: 190%;
     left: 50%;
     width: 100vw;
     transform: translateX(-50%);
@@ -2260,30 +2267,38 @@ p {
     background-color: rgba(221, 228, 239, 0.95);
     background-image:
       url("data:image/svg+xml,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'180' height%3D'180'%3E%3Cfilter id%3D'n'%3E%3CfeTurbulence type%3D'fractalNoise' baseFrequency%3D'.8' numOctaves%3D'3' stitchTiles%3D'stitch'%2F%3E%3CfeColorMatrix values%3D'0 0 0 0 .32  0 0 0 0 .28  0 0 0 0 .22  0 0 0 .16 -.03'%2F%3E%3C%2Ffilter%3E%3Crect width%3D'100%25' height%3D'100%25' filter%3D'url(%23n)'%2F%3E%3C%2Fsvg%3E"),
-      radial-gradient(ellipse 12% 120% at -3% 35%,
+      radial-gradient(ellipse 12% 63.16% at -3% 18.42%,
         rgba(250, 247, 242, 0.38) 0%, rgba(250, 247, 242, 0.357) 15%, rgba(250, 247, 242, 0.293) 30%, rgba(250, 247, 242, 0.201) 45%, rgba(250, 247, 242, 0.114) 60%, rgba(250, 247, 242, 0.046) 75%, rgba(250, 247, 242, 0.011) 88%, rgba(250, 247, 242, 0) 100%),
-      radial-gradient(ellipse 12% 120% at 103% 35%,
+      radial-gradient(ellipse 12% 63.16% at 103% 18.42%,
         rgba(250, 247, 242, 0.38) 0%, rgba(250, 247, 242, 0.357) 15%, rgba(250, 247, 242, 0.293) 30%, rgba(250, 247, 242, 0.201) 45%, rgba(250, 247, 242, 0.114) 60%, rgba(250, 247, 242, 0.046) 75%, rgba(250, 247, 242, 0.011) 88%, rgba(250, 247, 242, 0) 100%),
-      radial-gradient(ellipse 48% 65% at 79% 24%,
+      radial-gradient(ellipse 48% 34.21% at 79% 12.63%,
         rgba(133, 168, 233, 0.38) 0%, rgba(133, 168, 233, 0.357) 15%, rgba(133, 168, 233, 0.293) 30%, rgba(133, 168, 233, 0.201) 45%, rgba(133, 168, 233, 0.114) 60%, rgba(133, 168, 233, 0.046) 75%, rgba(133, 168, 233, 0.011) 88%, rgba(133, 168, 233, 0) 100%),
-      radial-gradient(ellipse 65% 80% at 88% 30%,
+      radial-gradient(ellipse 65% 42.11% at 88% 15.79%,
         rgba(153, 182, 236, 0.7) 0%, rgba(153, 182, 236, 0.658) 15%, rgba(153, 182, 236, 0.539) 30%, rgba(153, 182, 236, 0.371) 45%, rgba(153, 182, 236, 0.21) 60%, rgba(153, 182, 236, 0.084) 75%, rgba(153, 182, 236, 0.021) 88%, rgba(153, 182, 236, 0) 100%),
-      radial-gradient(ellipse 38% 65% at 40% 4%,
+      radial-gradient(ellipse 38% 34.21% at 40% 2.11%,
         rgba(221, 228, 239, 0.95) 0%, rgba(221, 228, 239, 0.893) 15%, rgba(221, 228, 239, 0.731) 30%, rgba(221, 228, 239, 0.503) 45%, rgba(221, 228, 239, 0.285) 60%, rgba(221, 228, 239, 0.114) 75%, rgba(221, 228, 239, 0.028) 88%, rgba(221, 228, 239, 0) 100%),
-      radial-gradient(ellipse 52% 62% at 8% 12%,
+      radial-gradient(ellipse 52% 32.63% at 8% 6.32%,
         rgba(173, 197, 237, 0.55) 0%, rgba(173, 197, 237, 0.517) 15%, rgba(173, 197, 237, 0.424) 30%, rgba(173, 197, 237, 0.292) 45%, rgba(173, 197, 237, 0.165) 60%, rgba(173, 197, 237, 0.066) 75%, rgba(173, 197, 237, 0.017) 88%, rgba(173, 197, 237, 0) 100%),
-      radial-gradient(ellipse 90% 90% at 30% 35%,
+      radial-gradient(ellipse 90% 47.37% at 30% 18.42%,
         rgba(196, 212, 239, 0.8) 0%, rgba(196, 212, 239, 0.752) 15%, rgba(196, 212, 239, 0.616) 30%, rgba(196, 212, 239, 0.424) 45%, rgba(196, 212, 239, 0.24) 60%, rgba(196, 212, 239, 0.096) 75%, rgba(196, 212, 239, 0.024) 88%, rgba(196, 212, 239, 0) 100%);
     -webkit-mask-image: linear-gradient(to bottom,
-      #000 0%, #000 48%, rgba(0, 0, 0, 0.94) 57%,
-        rgba(0, 0, 0, 0.78) 66%, rgba(0, 0, 0, 0.55) 75%,
-        rgba(0, 0, 0, 0.31) 84%, rgba(0, 0, 0, 0.12) 92%,
-        rgba(0, 0, 0, 0.03) 97%, transparent 100%);
+      #000 0%, #000 25.26%, rgba(0, 0, 0, 0.994) 29%,
+        rgba(0, 0, 0, 0.976) 32.74%, rgba(0, 0, 0, 0.946) 36.47%, rgba(0, 0, 0, 0.905) 40.21%,
+        rgba(0, 0, 0, 0.854) 43.95%, rgba(0, 0, 0, 0.794) 47.68%, rgba(0, 0, 0, 0.727) 51.42%,
+        rgba(0, 0, 0, 0.655) 55.16%, rgba(0, 0, 0, 0.578) 58.89%, rgba(0, 0, 0, 0.500) 62.63%,
+        rgba(0, 0, 0, 0.422) 66.37%, rgba(0, 0, 0, 0.345) 70.11%, rgba(0, 0, 0, 0.273) 73.84%,
+        rgba(0, 0, 0, 0.206) 77.58%, rgba(0, 0, 0, 0.146) 81.32%, rgba(0, 0, 0, 0.095) 85.05%,
+        rgba(0, 0, 0, 0.054) 88.79%, rgba(0, 0, 0, 0.024) 92.53%, rgba(0, 0, 0, 0.006) 96.26%,
+        transparent 100%);
     mask-image: linear-gradient(to bottom,
-      #000 0%, #000 48%, rgba(0, 0, 0, 0.94) 57%,
-        rgba(0, 0, 0, 0.78) 66%, rgba(0, 0, 0, 0.55) 75%,
-        rgba(0, 0, 0, 0.31) 84%, rgba(0, 0, 0, 0.12) 92%,
-        rgba(0, 0, 0, 0.03) 97%, transparent 100%);
+      #000 0%, #000 25.26%, rgba(0, 0, 0, 0.994) 29%,
+        rgba(0, 0, 0, 0.976) 32.74%, rgba(0, 0, 0, 0.946) 36.47%, rgba(0, 0, 0, 0.905) 40.21%,
+        rgba(0, 0, 0, 0.854) 43.95%, rgba(0, 0, 0, 0.794) 47.68%, rgba(0, 0, 0, 0.727) 51.42%,
+        rgba(0, 0, 0, 0.655) 55.16%, rgba(0, 0, 0, 0.578) 58.89%, rgba(0, 0, 0, 0.500) 62.63%,
+        rgba(0, 0, 0, 0.422) 66.37%, rgba(0, 0, 0, 0.345) 70.11%, rgba(0, 0, 0, 0.273) 73.84%,
+        rgba(0, 0, 0, 0.206) 77.58%, rgba(0, 0, 0, 0.146) 81.32%, rgba(0, 0, 0, 0.095) 85.05%,
+        rgba(0, 0, 0, 0.054) 88.79%, rgba(0, 0, 0, 0.024) 92.53%, rgba(0, 0, 0, 0.006) 96.26%,
+        transparent 100%);
   }
 
   section.hero::after {
@@ -2330,17 +2345,26 @@ p {
       background-color: rgba(221, 228, 239, 0.95);
       background-image:
         url("data:image/svg+xml,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'180' height%3D'180'%3E%3Cfilter id%3D'n'%3E%3CfeTurbulence type%3D'fractalNoise' baseFrequency%3D'.8' numOctaves%3D'3' stitchTiles%3D'stitch'%2F%3E%3CfeColorMatrix values%3D'0 0 0 0 .32  0 0 0 0 .28  0 0 0 0 .22  0 0 0 .16 -.03'%2F%3E%3C%2Ffilter%3E%3Crect width%3D'100%25' height%3D'100%25' filter%3D'url(%23n)'%2F%3E%3C%2Fsvg%3E"),
-        radial-gradient(ellipse 100% 48% at 90% 16%,
+        radial-gradient(ellipse 100% 25.26% at 90% 8.42%,
           rgba(133, 168, 233, 0.3) 0%, rgba(133, 168, 233, 0.282) 15%, rgba(133, 168, 233, 0.231) 30%, rgba(133, 168, 233, 0.159) 45%, rgba(133, 168, 233, 0.09) 60%, rgba(133, 168, 233, 0.036) 75%, rgba(133, 168, 233, 0.009) 88%, rgba(133, 168, 233, 0) 100%),
-        radial-gradient(ellipse 110% 60% at 88% 22%,
+        radial-gradient(ellipse 110% 31.58% at 88% 11.58%,
           rgba(153, 182, 236, 0.6) 0%, rgba(153, 182, 236, 0.564) 15%, rgba(153, 182, 236, 0.462) 30%, rgba(153, 182, 236, 0.318) 45%, rgba(153, 182, 236, 0.18) 60%, rgba(153, 182, 236, 0.072) 75%, rgba(153, 182, 236, 0.018) 88%, rgba(153, 182, 236, 0) 100%),
-        radial-gradient(ellipse 75% 38% at 15% 3%,
+        radial-gradient(ellipse 75% 20% at 15% 1.58%,
           rgba(221, 228, 239, 0.9) 0%, rgba(221, 228, 239, 0.846) 15%, rgba(221, 228, 239, 0.693) 30%, rgba(221, 228, 239, 0.477) 45%, rgba(221, 228, 239, 0.27) 60%, rgba(221, 228, 239, 0.108) 75%, rgba(221, 228, 239, 0.027) 88%, rgba(221, 228, 239, 0) 100%),
-        radial-gradient(ellipse 110% 50% at 0% 43%,
+        radial-gradient(ellipse 110% 26.32% at 0% 22.63%,
           rgba(173, 197, 237, 0.55) 0%, rgba(173, 197, 237, 0.517) 15%, rgba(173, 197, 237, 0.424) 30%, rgba(173, 197, 237, 0.292) 45%, rgba(173, 197, 237, 0.165) 60%, rgba(173, 197, 237, 0.066) 75%, rgba(173, 197, 237, 0.017) 88%, rgba(173, 197, 237, 0) 100%),
-        radial-gradient(ellipse 120% 55% at 50% 25%,
+        radial-gradient(ellipse 120% 28.95% at 50% 13.16%,
           rgba(196, 212, 239, 0.75) 0%, rgba(196, 212, 239, 0.705) 15%, rgba(196, 212, 239, 0.578) 30%, rgba(196, 212, 239, 0.398) 45%, rgba(196, 212, 239, 0.225) 60%, rgba(196, 212, 239, 0.09) 75%, rgba(196, 212, 239, 0.022) 88%, rgba(196, 212, 239, 0) 100%);
     }
+  }
+
+  /* Keep text readable in the sections reached by the extended gradient. */
+  main > .testimonials,
+  main > .services,
+  main > .kas-content > .cs-section:nth-child(-n + 3) {
+    --text-dim: #354253;
+    --text-faint: #435164;
+    --accent: #1D5E54;
   }
 
   /* Blend the fixed navigation into the hero until the page is scrolled.
