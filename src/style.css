@@ -1815,3 +1815,157 @@ p {
     list-style-position: inside;
   }
 }
+
+/* ================================
+   SOFT GRADIENT HEROES (Cantaloupe)
+   Palette: #D9E3CF, #B2C998, #EEAE86, #87BE81, #DE8F52.
+   Screen only; print and the Sprint PDF keep their original styles.
+   ================================ */
+@media screen {
+  html:has(section.hero),
+  html:has(.kas-header) {
+    overflow-x: clip;
+  }
+
+  section.hero,
+  .kas-header {
+    position: relative;
+    isolation: isolate;
+  }
+
+  section.hero::before,
+  .kas-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    z-index: -1;
+    pointer-events: none;
+    background-color: rgba(217, 227, 207, 0.70);
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'180' height%3D'180'%3E%3Cfilter id%3D'n'%3E%3CfeTurbulence type%3D'fractalNoise' baseFrequency%3D'.8' numOctaves%3D'3' stitchTiles%3D'stitch'%2F%3E%3CfeColorMatrix values%3D'0 0 0 0 .32  0 0 0 0 .28  0 0 0 0 .22  0 0 0 .16 -.03'%2F%3E%3C%2Ffilter%3E%3Crect width%3D'100%25' height%3D'100%25' filter%3D'url(%23n)'%2F%3E%3C%2Fsvg%3E"),
+      radial-gradient(ellipse 42% 55% at 91% 36%,
+        rgba(222, 143, 82, 0.32) 0%, rgba(222, 143, 82, 0.301) 15%, rgba(222, 143, 82, 0.246) 30%, rgba(222, 143, 82, 0.17) 45%, rgba(222, 143, 82, 0.096) 60%, rgba(222, 143, 82, 0.038) 75%, rgba(222, 143, 82, 0.01) 88%, rgba(222, 143, 82, 0) 100%),
+      radial-gradient(ellipse 48% 72% at 96% 30%,
+        rgba(238, 174, 134, 0.88) 0%, rgba(238, 174, 134, 0.827) 15%, rgba(238, 174, 134, 0.678) 30%, rgba(238, 174, 134, 0.466) 45%, rgba(238, 174, 134, 0.264) 60%, rgba(238, 174, 134, 0.106) 75%, rgba(238, 174, 134, 0.026) 88%, rgba(238, 174, 134, 0) 100%),
+      radial-gradient(ellipse 30% 42% at 84% 3%,
+        rgba(238, 174, 134, 0.55) 0%, rgba(238, 174, 134, 0.517) 15%, rgba(238, 174, 134, 0.424) 30%, rgba(238, 174, 134, 0.292) 45%, rgba(238, 174, 134, 0.165) 60%, rgba(238, 174, 134, 0.066) 75%, rgba(238, 174, 134, 0.017) 88%, rgba(238, 174, 134, 0) 100%),
+      radial-gradient(ellipse 25% 60% at 59% 42%,
+        rgba(250, 247, 242, 0.92) 0%, rgba(250, 247, 242, 0.865) 15%, rgba(250, 247, 242, 0.708) 30%, rgba(250, 247, 242, 0.488) 45%, rgba(250, 247, 242, 0.276) 60%, rgba(250, 247, 242, 0.11) 75%, rgba(250, 247, 242, 0.028) 88%, rgba(250, 247, 242, 0) 100%),
+      radial-gradient(ellipse 45% 55% at 53% -8%,
+        rgba(217, 227, 207, 0.9) 0%, rgba(217, 227, 207, 0.846) 15%, rgba(217, 227, 207, 0.693) 30%, rgba(217, 227, 207, 0.477) 45%, rgba(217, 227, 207, 0.27) 60%, rgba(217, 227, 207, 0.108) 75%, rgba(217, 227, 207, 0.027) 88%, rgba(217, 227, 207, 0) 100%),
+      radial-gradient(ellipse 43% 60% at 12% 0%,
+        rgba(135, 190, 129, 0.27) 0%, rgba(135, 190, 129, 0.254) 15%, rgba(135, 190, 129, 0.208) 30%, rgba(135, 190, 129, 0.143) 45%, rgba(135, 190, 129, 0.081) 60%, rgba(135, 190, 129, 0.032) 75%, rgba(135, 190, 129, 0.008) 88%, rgba(135, 190, 129, 0) 100%),
+      radial-gradient(ellipse 58% 78% at -5% 24%,
+        rgba(178, 201, 152, 0.6) 0%, rgba(178, 201, 152, 0.564) 15%, rgba(178, 201, 152, 0.462) 30%, rgba(178, 201, 152, 0.318) 45%, rgba(178, 201, 152, 0.18) 60%, rgba(178, 201, 152, 0.072) 75%, rgba(178, 201, 152, 0.018) 88%, rgba(178, 201, 152, 0) 100%),
+      radial-gradient(ellipse 45% 55% at 62% -10%,
+        rgba(178, 201, 152, 0.32) 0%, rgba(178, 201, 152, 0.301) 15%, rgba(178, 201, 152, 0.246) 30%, rgba(178, 201, 152, 0.17) 45%, rgba(178, 201, 152, 0.096) 60%, rgba(178, 201, 152, 0.038) 75%, rgba(178, 201, 152, 0.01) 88%, rgba(178, 201, 152, 0) 100%),
+      radial-gradient(ellipse 65% 55% at 20% 72%,
+        rgba(250, 247, 242, 0.85) 0%, rgba(250, 247, 242, 0.799) 15%, rgba(250, 247, 242, 0.654) 30%, rgba(250, 247, 242, 0.451) 45%, rgba(250, 247, 242, 0.255) 60%, rgba(250, 247, 242, 0.102) 75%, rgba(250, 247, 242, 0.025) 88%, rgba(250, 247, 242, 0) 100%);
+    -webkit-mask-image: linear-gradient(to bottom,
+      #000 0%, #000 48%, rgba(0, 0, 0, 0.94) 57%,
+        rgba(0, 0, 0, 0.78) 66%, rgba(0, 0, 0, 0.55) 75%,
+        rgba(0, 0, 0, 0.31) 84%, rgba(0, 0, 0, 0.12) 92%,
+        rgba(0, 0, 0, 0.03) 97%, transparent 100%);
+    mask-image: linear-gradient(to bottom,
+      #000 0%, #000 48%, rgba(0, 0, 0, 0.94) 57%,
+        rgba(0, 0, 0, 0.78) 66%, rgba(0, 0, 0, 0.55) 75%,
+        rgba(0, 0, 0, 0.31) 84%, rgba(0, 0, 0, 0.12) 92%,
+        rgba(0, 0, 0, 0.03) 97%, transparent 100%);
+  }
+
+  section.hero::after {
+    content: none;
+  }
+
+  section.hero .hero-above,
+  .kas-header .hero-above,
+  section.hero .hero-body,
+  section.hero .hero-bullets span,
+  section.hero .hero-scroll,
+  .kas-header .kas-subtitle,
+  .kas-header .cs-back,
+  .kas-header .kas-email,
+  .kas-header .kas-pdf-download {
+    color: var(--text-mid);
+  }
+
+  section.hero .hero-bullets span::before,
+  section.hero h1 em,
+  section.hero .hero-cta:hover,
+  .kas-header .hero-cta:hover,
+  .kas-header .cs-back:hover,
+  .kas-header .kas-email:hover,
+  .kas-header .kas-pdf-download:hover {
+    color: #1D5E54;
+  }
+
+  .kas-header .kas-pills span {
+    background: rgba(250, 247, 242, 0.72);
+  }
+
+  @media (max-width: 768px) {
+    section.hero::before,
+    .kas-header::before {
+      background-color: rgba(217, 227, 207, 0.72);
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'180' height%3D'180'%3E%3Cfilter id%3D'n'%3E%3CfeTurbulence type%3D'fractalNoise' baseFrequency%3D'.8' numOctaves%3D'3' stitchTiles%3D'stitch'%2F%3E%3CfeColorMatrix values%3D'0 0 0 0 .32  0 0 0 0 .28  0 0 0 0 .22  0 0 0 .16 -.03'%2F%3E%3C%2Ffilter%3E%3Crect width%3D'100%25' height%3D'100%25' filter%3D'url(%23n)'%2F%3E%3C%2Fsvg%3E"),
+        radial-gradient(ellipse 95% 40% at 110% 24%,
+          rgba(222, 143, 82, 0.23) 0%, rgba(222, 143, 82, 0.216) 15%, rgba(222, 143, 82, 0.177) 30%, rgba(222, 143, 82, 0.122) 45%, rgba(222, 143, 82, 0.069) 60%, rgba(222, 143, 82, 0.028) 75%, rgba(222, 143, 82, 0.007) 88%, rgba(222, 143, 82, 0) 100%),
+        radial-gradient(ellipse 105% 52% at 110% 27%,
+          rgba(238, 174, 134, 0.72) 0%, rgba(238, 174, 134, 0.677) 15%, rgba(238, 174, 134, 0.554) 30%, rgba(238, 174, 134, 0.382) 45%, rgba(238, 174, 134, 0.216) 60%, rgba(238, 174, 134, 0.086) 75%, rgba(238, 174, 134, 0.022) 88%, rgba(238, 174, 134, 0) 100%),
+        radial-gradient(ellipse 65% 35% at 48% 35%,
+          rgba(250, 247, 242, 0.4) 0%, rgba(250, 247, 242, 0.376) 15%, rgba(250, 247, 242, 0.308) 30%, rgba(250, 247, 242, 0.212) 45%, rgba(250, 247, 242, 0.12) 60%, rgba(250, 247, 242, 0.048) 75%, rgba(250, 247, 242, 0.012) 88%, rgba(250, 247, 242, 0) 100%),
+        radial-gradient(ellipse 100% 45% at -15% 0%,
+          rgba(135, 190, 129, 0.25) 0%, rgba(135, 190, 129, 0.235) 15%, rgba(135, 190, 129, 0.193) 30%, rgba(135, 190, 129, 0.133) 45%, rgba(135, 190, 129, 0.075) 60%, rgba(135, 190, 129, 0.03) 75%, rgba(135, 190, 129, 0.007) 88%, rgba(135, 190, 129, 0) 100%),
+        radial-gradient(ellipse 110% 55% at -15% 38%,
+          rgba(178, 201, 152, 0.48) 0%, rgba(178, 201, 152, 0.451) 15%, rgba(178, 201, 152, 0.37) 30%, rgba(178, 201, 152, 0.254) 45%, rgba(178, 201, 152, 0.144) 60%, rgba(178, 201, 152, 0.058) 75%, rgba(178, 201, 152, 0.014) 88%, rgba(178, 201, 152, 0) 100%);
+    }
+  }
+
+  /* Blend the fixed navigation into the hero until the page is scrolled.
+     Browsers without scroll-driven animations keep the original navigation. */
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      body:has(section.hero) .site-nav,
+      body:has(.kas-header) .site-nav {
+        animation-name: gradient-hero-nav;
+        animation-timing-function: linear;
+        animation-fill-mode: both;
+        animation-timeline: scroll(root block);
+        animation-range: 0 80px;
+      }
+
+      body:has(section.hero) .nav-right a,
+      body:has(.kas-header) .nav-right a {
+        color: var(--text-mid);
+      }
+      body:has(section.hero) .nav-right a.nav-cta,
+      body:has(.kas-header) .nav-right a.nav-cta {
+        color: #12463E !important;
+      }
+      body:has(section.hero) .nav-right a:hover,
+      body:has(.kas-header) .nav-right a:hover {
+        color: var(--text) !important;
+      }
+    }
+  }
+
+  @keyframes gradient-hero-nav {
+    from {
+      background-color: rgba(250, 247, 242, 0);
+      border-bottom-color: rgba(221, 214, 203, 0);
+      -webkit-backdrop-filter: blur(0);
+      backdrop-filter: blur(0);
+    }
+    to {
+      background-color: rgba(250, 247, 242, 0.9);
+      border-bottom-color: rgba(221, 214, 203, 0.5);
+      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px);
+    }
+  }
+}
